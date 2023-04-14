@@ -42,8 +42,6 @@ ________________________________________________________________________________
 
 # DateFormat
 
-![image](https://user-images.githubusercontent.com/82621923/232079372-df95aac5-ebb3-4078-a7cd-b92b4b06285b.png)
-
 --- ADICIONAR NO pubspec.yaml -> adicinar e clicar em pubget.
 ```
 dependences:
@@ -55,14 +53,14 @@ dependences:
   curpentino_icons: ^1.0.2
   intl:
 ```
---- CÓDIGO
 
+![image](https://user-images.githubusercontent.com/82621923/232080465-cc2ae442-1ed8-4369-aca1-b0a4c62ddbd3.png)
 ```dart
 import 'package:intl/intl.dart';
 
 print(DateFormat('dd/MMM/yyyy - hh:mm:ss').format(DateTime.now()));
 ```
-ou
+![image](https://user-images.githubusercontent.com/82621923/232080509-3f090a60-157c-4bf0-96f5-81581dcfadfa.png)
 ```dart
 import 'package:intl/intl.dart';
 
