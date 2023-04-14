@@ -38,7 +38,7 @@ class _HomePageState extends State<HomePage> {
 ```
 # DateFormat
 
-![image](https://user-images.githubusercontent.com/82621923/232079243-dfb2b06a-2325-40e6-9417-af5dc9b5bcba.png)
+![image](https://user-images.githubusercontent.com/82621923/232079372-df95aac5-ebb3-4078-a7cd-b92b4b06285b.png)
 
 --- ADICIONAR NO pubspec.yaml -> adicinar e clicar em pubget.
 ```
