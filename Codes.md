@@ -38,6 +38,8 @@ class _HomePageState extends State<HomePage> {
 ```
 # DateFormat
 
+![image](https://user-images.githubusercontent.com/82621923/232079065-d7cc55d6-5567-4b59-ba31-a41fe1bbf73d.png)
+
 --- ADICIONAR NO pubspec.yaml -> adicinar e clicar em pubget.
 ```
 dependences:
@@ -51,6 +53,12 @@ dependences:
 ```
 --- CÓDIGO
 
+```dart
+import 'package:intl/intl.dart';
+
+print(DateFormat('dd/MMM/yyyy - hh:mm:ss').format(DateTime.now()));
+```
+ou
 ```dart
 import 'package:intl/intl.dart';
 
