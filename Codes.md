@@ -36,3 +36,23 @@ class _HomePageState extends State<HomePage> {
   }
 }
 ```
+# DateFormat
+
+--- ADICIONAR NO pubspec.yaml -> adicinar e clicar em pubget.
+```
+dependences:
+  flutter:
+    sdk: flutter
+
+  #the following...
+  #use with the...
+  curpentino_icons: ^1.0.2
+  intl:
+```
+--- CÓDIGO
+
+```dart
+import 'package:intl/intl.dart';
+
+print(DateFormat('dd/MM/yyyy - hh:mm:ss').format(DateTime.now()));
+```
